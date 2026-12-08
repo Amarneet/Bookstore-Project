@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Discover your next favorite read at Paper & Pine, an independent online bookshop.">
+	<title>Paper &amp; Pine — Books for curious minds</title>
+	<link rel="stylesheet" href="style.css">
+	<script src="script.js" defer></script>
+</head>
+<body>
+	<div class="announcement">A LITTLE SOMETHING FOR YOUR NEXT CHAPTER — FREE SHIPPING OVER $40</div>
+	<header class="header">
+		<div class="header-inner">
+			<a class="brand" href="#home" aria-label="Paper and Pine home">paper <span>&amp;</span> pine</a>
+			<nav aria-label="Main navigation">
+				<a href="#books">Shop books</a>
+				<a href="#categories">Collections</a>
+				<a href="#about">Our story</a>
+				<button class="nav-button" id="open-orders" type="button" aria-haspopup="dialog" aria-controls="orders-dialog">My orders</button>
+			</nav>
+			<div class="header-actions">
+				<input class="search" id="search" type="search" placeholder="Find a book..." aria-label="Search books">
+				<button class="cart-button" id="open-cart" type="button" aria-label="Open shopping bag" aria-haspopup="dialog" aria-controls="cart-dialog">Bag <span class="cart-count" id="cart-count">0</span></button>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero" id="home">
+			<div class="hero-inner">
+				<div>
+					<div class="eyebrow">A bookshop for the curious</div>
+					<h1>Stories that stay with you.</h1>
+					<p class="hero-copy">Thoughtful reads, beautiful editions, and little-known gems — handpicked for wherever your imagination wanders.</p>
+					<a class="button" href="#books">Find your next read &nbsp; →</a>
+				</div>
+				<div class="hero-art" aria-label="Featured book illustration">
+					<div class="hero-book"><small>PAPER &amp; PINE EDITIONS</small><strong>The<br>Quiet<br>Hours</strong><em>A NOVEL OF SMALL WONDERS</em></div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section" id="categories">
+			<div class="section-heading">
+				<div><div class="eyebrow">Browse by mood</div><h2>Find your shelf</h2></div>
+				<a class="text-link" href="#books">Explore all books &nbsp; →</a>
+			</div>
+			<div class="categories">
+				<a class="category" href="#books"><span class="category-icon" aria-hidden="true">✦</span><strong>Fiction</strong><small>Worlds to get lost in</small></a>
+				<a class="category" href="#books"><span class="category-icon" aria-hidden="true">⌂</span><strong>Nonfiction</strong><small>Ideas for everyday life</small></a>
+				<a class="category" href="#books"><span class="category-icon" aria-hidden="true">❋</span><strong>Poetry</strong><small>Words that linger</small></a>
+				<a class="category" href="#books"><span class="category-icon" aria-hidden="true">☼</span><strong>Young readers</strong><small>Big adventures begin here</small></a>
+			</div>
+		</section>
+
+		<section class="books-section" id="books">
+			<div class="books-wrap">
+				<div class="section-heading">
+					<div><div class="eyebrow">Good books, good company</div><h2>Reader favorites</h2></div>
+					<a class="text-link" href="#books">View the collection &nbsp; →</a>
+				</div>
+				<div class="book-grid" id="book-grid">
+					<article class="book-card" data-book-id="hidden-garden" data-title="The Hidden Garden" data-author="Mira Ellis" data-category="fiction">
+						<div class="book-cover"><span class="badge">Bestseller</span><div class="cover cover-a"><small>A PAPER &amp; PINE PICK</small><strong>The<br>Hidden<br>Garden</strong><em>MIRA ELLIS</em></div></div>
+						<div class="book-info"><h3>The Hidden Garden</h3><p class="author">Mira Ellis</p><div class="book-bottom"><span class="price">$18.00</span><button class="add-button" data-price="18" type="button">Add to bag</button></div></div>
+					</article>
+					<article class="book-card" data-book-id="small-things" data-title="A Map of Small Things" data-author="Jonah Reed" data-category="fiction">
+						<div class="book-cover"><span class="badge">Staff pick</span><div class="cover cover-b"><small>AN UNEXPECTED JOURNEY</small><strong>A Map<br>of Small<br>Things</strong><em>JONAH REED</em></div></div>
+						<div class="book-info"><h3>A Map of Small Things</h3><p class="author">Jonah Reed</p><div class="book-bottom"><span class="price">$22.00</span><button class="add-button" data-price="22" type="button">Add to bag</button></div></div>
+					</article>
+					<article class="book-card" data-book-id="art-of-noticing" data-title="The Art of Noticing" data-author="Clara Bennett" data-category="nonfiction">
+						<div class="book-cover"><div class="cover cover-c"><small>MAKE ROOM FOR WONDER</small><strong>The Art<br>of<br>Noticing</strong><em>CLARA BENNETT</em></div></div>
+						<div class="book-info"><h3>The Art of Noticing</h3><p class="author">Clara Bennett</p><div class="book-bottom"><span class="price">$16.50</span><button class="add-button" data-price="16.5" type="button">Add to bag</button></div></div>
+					</article>
+					<article class="book-card" data-book-id="wildflower-words" data-title="Wildflower Words" data-author="June Parker" data-category="poetry">
+						<div class="book-cover"><span class="badge">New</span><div class="cover cover-d"><small>POEMS FOR EVERY SEASON</small><strong>Wildflower<br>Words</strong><em>JUNE PARKER</em></div></div>
+						<div class="book-info"><h3>Wildflower Words</h3><p class="author">June Parker</p><div class="book-bottom"><span class="price">$14.00</span><button class="add-button" data-price="14" type="button">Add to bag</button></div></div>
+					</article>
+				</div>
+				<p class="empty-state" id="empty-state">No books found. Try another title or author.</p>
+			</div>
+		</section>
+
+		<section class="promise" id="about">
+			<div class="promise-inner">
+				<div class="promise-item"><span aria-hidden="true">♧</span><strong>Independently curated</strong><p>Every title is chosen with care by readers, for readers.</p></div>
+				<div class="promise-item"><span aria-hidden="true">♡</span><strong>Wrapped with love</strong><p>Thoughtful packaging makes every book feel like a gift.</p></div>
+				<div class="promise-item"><span aria-hidden="true">↗</span><strong>Read a little wider</strong><p>Discover fresh voices and stories from around the world.</p></div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<div class="footer-inner">
+			<div><a class="brand" href="#home">paper <span>&amp;</span> pine</a><p>Made for slow mornings and one-more-chapter nights.</p></div>
+			<div class="footer-links"><a href="#books">Shop</a><a href="#about">About</a><a href="mailto:hello@paperandpine.example">Contact</a></div>
+		</div>
+	</footer>
+	<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+	<dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title" aria-describedby="demo-note">
+		<div class="cart-dialog-header">
+			<h2 id="cart-title">Your bag</h2>
+			<button class="dialog-close" id="close-cart" type="button" aria-label="Close shopping bag">&times;</button>
+		</div>
+		<p class="cart-empty" id="cart-empty">Your bag is empty. Add a book to get started.</p>
+		<ul class="cart-items" id="cart-items"></ul>
+		<p class="cart-total"><strong>Total</strong><strong id="cart-total">$0.00</strong></p>
+		<p class="demo-note" id="demo-note">Stripe Checkout test mode. You’ll be redirected to Stripe; test mode does not charge real money.</p>
+		<form class="checkout-form" id="checkout-form" hidden>
+			<label for="customer-name">Full name</label>
+			<input id="customer-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+			<label for="customer-email">Email</label>
+			<input id="customer-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+			<label for="shipping-address">Shipping address</label>
+			<textarea id="shipping-address" name="address" autocomplete="street-address" maxlength="500" rows="3" required></textarea>
+			<button class="button checkout-button" id="place-order" type="submit">Continue to Stripe Checkout</button>
+		</form>
+		<p class="checkout-message" id="checkout-message" role="status" aria-live="polite"></p>
+	</dialog>
+
+	<dialog class="cart-dialog" id="orders-dialog" aria-labelledby="orders-title">
+		<div class="cart-dialog-header">
+			<h2 id="orders-title">My orders</h2>
+			<button class="dialog-close" id="close-orders" type="button" aria-label="Close order history">&times;</button>
+		</div>
+		<p class="cart-empty" id="orders-empty">No orders yet.</p>
+		<ul class="orders-list" id="orders-list"></ul>
+		<p class="demo-note">Test payments do not charge real money. This demo does not arrange shipping.</p>
+	</dialog>
+</body>
+</html>
