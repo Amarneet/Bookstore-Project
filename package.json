@@ -1,0 +1,12 @@
+{
+  "name": "bookshop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Paper & Pine online bookshop",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
